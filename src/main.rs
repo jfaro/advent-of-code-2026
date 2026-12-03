@@ -9,4 +9,5 @@ where
 
 fn main() {
     print_solution(1, 1, day_1::part_1());
+    print_solution(1, 2, day_1::part_2());
 }
