@@ -1,4 +1,4 @@
-const INSTRUCTIONS: &str = include_str!("../../inputs/day_2.txt");
+const INSTRUCTIONS: &str = include_str!("../inputs/day_2.txt");
 
 const RING: &str = "roygbv";
 
