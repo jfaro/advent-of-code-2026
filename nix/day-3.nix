@@ -1,7 +1,7 @@
 { pkgs }:
 with pkgs;
 let
-  input = lib.readFile ../inputs/day_3.txt;
+  input = lib.readFile ../inputs/day3_input.txt;
 
   # Rows of the map, each a list of characters.
   grid = map lib.stringToCharacters (lib.splitString "\n" (lib.trim input));

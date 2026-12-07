@@ -3,7 +3,7 @@ with pkgs;
 let
   run = largest:
     let
-      input = lib.readFile ../inputs/day_1.txt;
+      input = lib.readFile ../inputs/day1_input.txt;
 
       # Get all lines in input.
       idsStrRaw = lib.splitString "\n" input;

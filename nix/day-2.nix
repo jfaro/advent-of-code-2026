@@ -1,7 +1,7 @@
 { pkgs }:
 with pkgs;
 let
-  input = lib.readFile ../inputs/day_2.txt;
+  input = lib.readFile ../inputs/day2_input.txt;
 
   goals = lib.stringToCharacters (lib.trim input);
 

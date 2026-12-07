@@ -1,7 +1,7 @@
 use std::collections::HashMap;
 
 fn sorted_counts(largest: bool) -> Vec<(u64, u64)> {
-    let ids = include_str!("../inputs/day_1.txt");
+    let ids = include_str!("../inputs/day1_input.txt");
 
     let mut counts = HashMap::<u64, u64>::new();
     for id in ids.lines() {

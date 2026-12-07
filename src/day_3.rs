@@ -1,4 +1,4 @@
-const FOREST: &str = include_str!("../inputs/day_3.txt");
+const FOREST: &str = include_str!("../inputs/day3_input.txt");
 
 const TREE: u8= b'#';
 
