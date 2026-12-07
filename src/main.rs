@@ -11,5 +11,7 @@ where
 fn main() {
     print_solution(1, 1, day_1::part_1());
     print_solution(1, 2, day_1::part_2());
+
     print_solution(2, 1, day_2::part_1());
+    print_solution(2, 2, day_2::part_2());
 }
